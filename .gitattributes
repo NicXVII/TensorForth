@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Never normalize line endings in binary data
+*.pgm binary
+*.bin binary
